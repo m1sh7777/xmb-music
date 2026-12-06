@@ -1,35 +1,36 @@
 # <img src="assets/logo.png" width="32" height="32" alt=""> XMB Music
 
-**[Download XMB Music 1.3 Beta 1 for Android](https://github.com/m1sh7777/xmb-music/releases/download/v1.3-beta.1/XMB-Music-v1.3-beta.1.apk)**
+**[Download XMB Music 1.4 for Android](https://github.com/m1sh7777/xmb-music/releases/download/v1.4/XMB-Music-v1.4.apk)**
 
-XMB Music plays your local music with a PSP-inspired interface, a persistent Android library, background playback and four visualizer modes.
+I made XMB Music because I’ve always liked the PSP menu. I wanted to browse and play the music on my Android phone with the same kind of menus and movement.
+
+<p>
+  <img src="screenshots/xmb-home.webp" width="48%" alt="XMB home with Duvet playing">
+  <img src="screenshots/xmb-player.webp" width="48%" alt="Black music player with the control panel open">
+</p>
+<p>
+  <img src="screenshots/xmb-wave.webp" width="48%" alt="Purple XMB Waves visualizer">
+  <img src="screenshots/xmb-spectrum.webp" width="48%" alt="XMB Spectrum visualizer">
+</p>
 
 ## Install
 
-Open the downloaded APK on Android and allow installation from your browser or file manager if prompted. Then use **Import Music** to add tracks to your library.
+Open the APK on your phone. If Android asks, allow installs from the app that opened it. Then open XMB Music and tap **Import Music**.
 
-**Earlier debug-signed betas cannot update to 1.3 Beta 1 in place.** Android requires an update to use the same signing certificate as the installed app. This beta uses XMB Music’s persistent signing certificate.
+You can install 1.4 over 1.3 Beta 1. Earlier debug-signed betas require a fresh install.
 
-## Screenshots
+[Read the 1.4 release notes](https://github.com/m1sh7777/xmb-music/releases/tag/v1.4).
 
-Captured at 1200 × 540 in the final 1.3 Beta 1 APK on an Android 16 emulator. All player views use the same sample track, “Evening Lines” by Harbor Lights.
+## How I built it
 
-| XMB home | Music player with artwork and track information |
-| --- | --- |
-| <img src="screenshots/xmb-home.webp" width="480" alt="The XMB home screen with the Music category selected"> | <img src="screenshots/xmb-player.webp" width="480" alt="Evening Lines playing with its album artwork, artist and MP3 badge"> |
+I made the menus with HTML, CSS and JavaScript, and used GSAP for the transitions. Capacitor connects the interface to the Android code.
 
-| Wave visualizer, controls hidden | Spectrum visualizer, controls hidden |
-| --- | --- |
-| <img src="screenshots/xmb-wave.webp" width="480" alt="Blue Wave visualizer in the visual-only view"> | <img src="screenshots/xmb-spectrum.webp" width="480" alt="Spectrum visualizer with glowing cyan and amber blocks in the visual-only view"> |
-
-| Music player with the control panel open |
-| --- |
-| <img src="screenshots/xmb-panel.webp" width="480" alt="The floating two-row music control panel with Display information selected"> |
-
-[Read the 1.3 Beta 1 release notes](https://github.com/m1sh7777/xmb-music/releases/tag/v1.3-beta.1).
+Android’s Media3 player handles playback and keeps the music going when I leave the app or lock the phone. The app reads titles, artists and cover art from the files. Waves draws the audio signal on a canvas, and Spectrum shows how much energy is in different frequency bands.
 
 ## Credits
 
-Made by [mesh3al](https://github.com/m1sh7777). XMB Music is an independent fan project inspired by the PSP. It has no affiliation with Sony Interactive Entertainment.
+[Made by mesh3al](https://github.com/m1sh7777)
 
-The XMB white icon pack is credited to innercy. Startup visuals are adapted from the supplied *PSP Game Start Remade* project. The background wave draws inspiration from [fchavonet’s XMB Wave Background](https://github.com/fchavonet/creative_coding-xmb_wave_background).
+XMB Music is a PSP fan project. It has no affiliation with Sony Interactive Entertainment.
+
+XMB icons by innercy. Startup visuals are adapted from the supplied *PSP Game Start Remade* project. The background wave draws inspiration from [fchavonet’s XMB Wave Background](https://github.com/fchavonet/creative_coding-xmb_wave_background). The opening wave includes work by Mart (linkev) under the [MIT license](assets/startup-wave-LICENSE.txt).
