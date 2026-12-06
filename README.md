@@ -33,4 +33,4 @@ Android’s Media3 player handles playback and keeps the music going when I leav
 
 XMB Music is a PSP fan project. It has no affiliation with Sony Interactive Entertainment.
 
-XMB icons by innercy. Startup visuals are adapted from the supplied *PSP Game Start Remade* project. The background wave draws inspiration from [fchavonet’s XMB Wave Background](https://github.com/fchavonet/creative_coding-xmb_wave_background). The opening wave includes work by Mart (linkev) under the [MIT license](assets/startup-wave-LICENSE.txt).
+XMB icons by innercy. The background wave draws inspiration from [fchavonet’s XMB Wave Background](https://github.com/fchavonet/creative_coding-xmb_wave_background). The opening wave includes work by Mart (linkev) under the [MIT license](assets/startup-wave-LICENSE.txt).
